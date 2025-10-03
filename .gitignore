@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Environment
+env/
+.venv/
+.conda/
+
+# OS
+.DS_Store
+Thumbs.db
